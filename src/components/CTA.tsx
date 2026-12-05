@@ -40,7 +40,7 @@ export default function CTA() {
           </h2>
 
           <p className="text-lg leading-relaxed mb-10 max-w-xl mx-auto" style={{ color: '#64748B' }}>
-            Lass uns gemeinsam deine Online-Präsenz auf das nächste Level bringen.
+            Erzähl mir, was deine Website oder App können soll.
             Kostenlose Erstberatung – direkt mit Kevin.
           </p>
 

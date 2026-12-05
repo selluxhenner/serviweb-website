@@ -63,7 +63,7 @@ const FEATURED = [
       </svg>
     ),
     label: 'App-Entwicklung',
-    desc: 'Native mobile Apps für iOS und Android mit React Native – für ein nahtloses Benutzererlebnis auf allen Geräten.',
+    desc: 'Native mobile Apps für iOS und Android mit React Native – eine Codebasis für beide Plattformen.',
     tags: ['React Native', 'iOS', 'Android'],
     features: ['iOS & Android aus einer Codebasis', 'React Native für optimale Performance', 'Benutzerkonten, Push-Nachrichten, Offline-Modus'],
   },
