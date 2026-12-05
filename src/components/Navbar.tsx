@@ -28,7 +28,7 @@ const FEATURED: FeaturedItem[] = [
 const MEGA_WEBSITES: MegaLink[] = [
   { name: 'VISION KUNST',         href: 'https://vision-wil.ch',        dot: '#2563EB' },
   { name: 'Tiger Wil', href: 'https://tiger-wil.ch', dot: '#2563EB' },
-  { name: 'Dj Happytunes',       href: 'https://dj-happytunes.ch',      dot: '#2563EB' },
+  { name: 'Ski Service Joel',     href: 'https://skiservice-joel.ch',    dot: '#2563EB' },
 ]
 
 const MEGA_APPS: MegaLink[] = [

@@ -11,7 +11,6 @@ import PageLayout from '../components/PageLayout'
 import SEO from '../components/SEO'
 
 import tigerImg      from '../assets/images/projects/tiger.jpg'
-import happytunesImg from '../assets/images/projects/happytunes.jpg'
 import visionWilImg  from '../assets/images/projects/vision-wil.jpg'
 import skiserviceImg from '../assets/images/projects/skiservice-joel.jpg'
 import disruptecImg  from '../assets/images/projects/disruptec.jpg'
@@ -83,12 +82,6 @@ const WEBSITES = [
     desc: 'Moderne Website mit umfassendem Menü, Galerie und Reservierungsfunktion.',
     features: ['Menü-Übersicht', 'Bildergalerie', 'Öffnungszeiten', 'Kontakt & Standort'],
     image: tigerImg,
-  },
-  {
-    name: 'DJ Happy Tunes', subtitle: 'DJ & Entertainment', url: 'djhappytunes.com', category: 'Entertainment',
-    desc: 'Dynamische Portfolio-Website für DJ mit Musikproben, Event-Historie und Buchungsanfrage.',
-    features: ['Portfolio', 'Musikproben', 'Event-Liste', 'Buchungsformular'],
-    image: happytunesImg,
   },
   {
     name: 'VISION KUNST CAFÉBAR', subtitle: 'Urban Bar & Event – Wil', url: 'vision-wil.ch', category: 'Café & Bar',
