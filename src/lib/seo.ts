@@ -15,9 +15,9 @@ export const SITE = {
   founderTitle: 'Webentwickler & Webdesigner',
   addressRegion: 'St. Gallen',
   addressCountry: 'CH',
-  geo: { lat: 47.4245, lng: 9.3767 },
   inLanguage: 'de-CH',
-  priceRange: 'CHF 890 – CHF 9000',
+  // Only what the site states visibly: packages start at CHF 890.– (see /leistungen).
+  priceRange: 'ab CHF 890',
   // Stable @id anchors — reused across every JSON-LD node so search/AI engines
   // can merge them into a single entity.
   ids: {
@@ -44,7 +44,12 @@ export const SITE = {
 } as const
 
 export interface Crumb { name: string; url: string }
-export interface Faq { question: string; answer: string }
+export interface Faq {
+  question: string
+  answer: string
+  /** Optional follow-up link shown under the visible answer (not part of the FAQPage JSON-LD). */
+  link?: { to: string; label: string }
+}
 
 const abs = (path: string) => (path.startsWith('http') ? path : `${SITE.url}${path}`)
 
