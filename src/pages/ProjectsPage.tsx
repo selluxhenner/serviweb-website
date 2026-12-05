@@ -90,7 +90,7 @@ const WEBSITES = [
     image: visionWilImg,
   },
   {
-    name: 'Ski Service Joel', subtitle: 'Skiservice in Wil', url: 'skiservice-joel.ch', category: 'Service',
+    name: 'Ski Service Joel', subtitle: 'Skiservice in Oberbüren', url: 'skiservice-joel.ch', category: 'Service',
     desc: 'Professionelle Skiservice-Website mit Terminplanung, Service-Übersicht und Kontaktformular.',
     features: ['Terminplanung', 'Service-Übersicht', 'Kontaktformular', 'Responsive Design'],
     image: skiserviceImg,

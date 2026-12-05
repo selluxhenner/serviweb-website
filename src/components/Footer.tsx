@@ -13,6 +13,7 @@ const REGION_LINKS = [
   { label: 'Webdesign Wil',        to: '/webdesign-wil' },
   { label: 'Webdesign Toggenburg', to: '/webdesign-toggenburg' },
   { label: 'Webdesign Thurgau',    to: '/webdesign-thurgau' },
+  { label: 'SEO Ostschweiz',       to: '/seo-ostschweiz' },
   { label: 'Alle Leistungen',      to: '/leistungen' },
 ]
 

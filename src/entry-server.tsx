@@ -7,13 +7,14 @@ import { StaticRouter } from 'react-router-dom/server'
 import { HelmetProvider } from 'react-helmet-async'
 import type { HelmetServerState } from 'react-helmet-async'
 import App from './App'
-import { LOCATIONS } from './data/locations'
+import { LOCATIONS, SEO_PAGE } from './data/locations'
 
 /** Every route that gets its own prerendered index.html. */
 export const PRERENDER_ROUTES: string[] = [
   '/',
   '/leistungen',
   ...LOCATIONS.map((l) => l.slug),
+  SEO_PAGE.slug,
   '/projekte',
   '/projekte/vocafy',
   '/projekte/school-companion',

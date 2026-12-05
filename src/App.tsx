@@ -13,7 +13,7 @@ import DatenschutzPage     from './pages/DatenschutzPage'
 import LocationPage        from './pages/LocationPage'
 import NotFoundPage        from './pages/NotFoundPage'
 
-import { LOCATIONS }       from './data/locations'
+import { LOCATIONS, SEO_PAGE } from './data/locations'
 import { markHydrated }    from './lib/hydrated'
 
 function ScrollToTop() {
@@ -46,10 +46,11 @@ function AnimatedRoutes() {
         <Route path="/projekte/daily-goals"        element={<DailyGoalsPage />} />
         <Route path="/leistungen"                  element={<ServicesPage />} />
 
-        {/* Location landing pages (Ostschweiz, Wil, Toggenburg) */}
+        {/* Location landing pages (Ostschweiz, Wil, Toggenburg, Thurgau) + SEO page, same template */}
         {LOCATIONS.map((loc) => (
           <Route key={loc.slug} path={loc.slug} element={<LocationPage data={loc} />} />
         ))}
+        <Route path={SEO_PAGE.slug} element={<LocationPage data={SEO_PAGE} />} />
 
         <Route path="/kontakt"                     element={<ContactPage />} />
         <Route path="/impressum"                   element={<ImpressumPage />} />
