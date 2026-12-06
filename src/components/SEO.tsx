@@ -64,7 +64,7 @@ export default function SEO({
       <meta name="keywords" content={keywords ?? DEFAULT_KEYWORDS} />
       <meta name="author" content="Kevin Schmid – Serviweb" />
       <meta name="geo.region" content="CH-SG" />
-      <meta name="geo.placename" content="St. Gallen, Ostschweiz" />
+      <meta name="geo.placename" content="Ostschweiz" />
       <meta name="robots" content={noIndex ? 'noindex, follow' : 'index, follow, max-image-preview:large'} />
       {fullCanonical && <link rel="canonical" href={fullCanonical} />}
 

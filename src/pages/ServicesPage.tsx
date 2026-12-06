@@ -3,6 +3,9 @@ import { Link } from 'react-router-dom'
 import PageLayout from '../components/PageLayout'
 import SEO from '../components/SEO'
 import Breadcrumbs from '../components/Breadcrumbs'
+import FAQ from '../components/FAQ'
+import { LOCATIONS, SEO_PAGE } from '../data/locations'
+import { serviceSchema, type Faq } from '../lib/seo'
 
 const Check = () => (
   <svg className="w-4 h-4 flex-shrink-0 mt-0.5" style={{ color: '#2563EB' }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
@@ -25,6 +28,7 @@ const SERVICES = [
     icon: 'M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z',
     tags: ['HTML / CSS', 'JavaScript', 'React', 'Node.js', 'Tailwind CSS'],
     timeline: '2–4 Wochen',
+    more: { to: '/webdesign-ostschweiz', label: 'Webdesign in der Ostschweiz: Ablauf und Beispiele' },
     included: [
       'Responsive Design für alle Geräte',
       'Kontaktformular & Reservierungssystem',
@@ -51,6 +55,7 @@ const SERVICES = [
     icon: 'M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z',
     tags: ['React Native', 'Expo', 'iOS', 'Android', 'Firebase'],
     timeline: '4–10 Wochen',
+    more: { to: '/projekte', label: 'App-Projekte ansehen' },
     included: [
       'iOS & Android aus einer Codebasis',
       'Benutzerkonten & Authentifizierung',
@@ -73,12 +78,13 @@ const SERVICES = [
     id: 'seo',
     label: 'SEO & Social Media',
     tagline: 'Gefunden werden, Kunden gewinnen',
-    desc: 'Technische Optimierung für bessere Auffindbarkeit in Suchmaschinen und professioneller Social Media Aufritt.',
+    desc: 'Technische Optimierung für bessere Auffindbarkeit in Suchmaschinen und professioneller Social-Media-Auftritt.',
     icon: 'M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z',
     tags: ['Google My Business', 'Meta Tags', 'Analytics', 'Sitemap'],
     timeline: '1–2 Wochen Setup',
+    more: { to: '/seo-ostschweiz', label: 'Lokale SEO in der Ostschweiz' },
     included: [
-      'Google My Business Einrichtung',
+      'Google-Unternehmensprofil (Google My Business) einrichten',
       'Meta-Tags & Open Graph Optimierung',
       'Sitemap & robots.txt',
       'Google Analytics / Search Console',
@@ -100,6 +106,7 @@ const SERVICES = [
     icon: 'M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z M15 13a3 3 0 11-6 0 3 3 0 016 0z',
     tags: ['Produktfotografie', 'Teamfotos', 'Interieur', 'Social Media'],
     timeline: '1–3 Tage',
+    more: undefined as { to: string; label: string } | undefined,
     included: [
       'Professionelles Shooting vor Ort',
       'Vollständige Bildbearbeitung',
@@ -116,15 +123,52 @@ const SERVICES = [
   },
 ]
 
+
+// Questions people ask before they commission a website or app ("du", like the rest of this page).
+const SERVICES_FAQ: Faq[] = [
+  {
+    question: 'Wie läuft es ab, wenn ich bei dir eine Website erstellen lassen will?',
+    answer:
+      'Wir beginnen mit einem kostenlosen Gespräch über Ziele, Zielgruppe und Wünsche. Danach erstelle ich Struktur und Wireframes, dann das Design passend zu deiner Marke. In der Entwicklung siehst du den Stand regelmässig und gibst Feedback. Nach Tests und Go-Live bleibe ich für Fragen und Änderungen erreichbar. Eine Website ist meist nach 2 bis 4 Wochen online.',
+    link: { to: '/kontakt', label: 'Gespräch vereinbaren' },
+  },
+  {
+    question: 'Kümmerst du dich auch um Hosting, Domain und SSL-Zertifikat für meine neue Website?',
+    answer:
+      'Ja. Hosting-Setup, Beratung zur Domain und das SSL-Zertifikat sind bei der Website-Entwicklung inbegriffen. Du musst dich nicht selbst um Anbieter und technische Einstellungen kümmern. Eine bestehende Domain kannst du behalten, die neue Website läuft dann unter deiner bisherigen Adresse.',
+  },
+  {
+    question: 'Wie lange dauert es, eine App für iOS und Android entwickeln zu lassen?',
+    answer:
+      'Eine App braucht in der Regel 4 bis 10 Wochen, je nach Umfang. Ich entwickle mit React Native, deshalb entstehen iOS und Android aus einer Codebasis. Benutzerkonten, Push-Benachrichtigungen und ein Cloud-Backend sind möglich. Die Einreichung im App Store und im Play Store übernehme ich, und nach dem Launch gibt es regelmässige Updates.',
+    link: { to: '/projekte', label: 'Apps von Serviweb' },
+  },
+  {
+    question: 'Lohnt sich SEO, wenn ich nur lokal in der Ostschweiz Kundschaft suche?',
+    answer:
+      'Gerade dann. Wer «Coiffeur Wil» oder «Restaurant Frauenfeld» sucht, will meist bald etwas kaufen oder reservieren. Mit einem vollständigen Google-Unternehmensprofil, schnellen Ladezeiten und Seiten, die Leistung und Ort klar nennen, erscheint dein Betrieb bei genau diesen Suchen. Das Setup dauert 1 bis 2 Wochen.',
+    link: { to: '/seo-ostschweiz', label: 'SEO in der Ostschweiz' },
+  },
+]
+
 export default function ServicesPage() {
   return (
     <PageLayout>
       <SEO
-        title="Leistungen – Webdesign, Apps & SEO Ostschweiz"
-        description="Webdesign, App-Entwicklung mit React & Next.js, SEO und Fotografie für Unternehmen in St. Gallen und der Ostschweiz. Massgeschneiderte Lösungen von Kevin Schmid – persönlich und fair."
+        title="Website erstellen lassen, Apps & SEO: Leistungen"
+        description="Website erstellen lassen, App für iOS und Android entwickeln, lokale SEO und Fotografie: Ablauf, Lieferzeiten und Pakete ab CHF 890.– bei Serviweb."
         canonical="/leistungen"
-        keywords="Webdesign St. Gallen, Webagentur Ostschweiz, App Entwicklung Ostschweiz, SEO Ostschweiz, React Webentwicklung Schweiz, Next.js Agentur Schweiz, Fotografie Unternehmen Ostschweiz"
+        keywords="Website erstellen lassen, Webseite erstellen lassen Ostschweiz, App entwickeln lassen, App Entwicklung Ostschweiz, SEO Ostschweiz, Fotografie Unternehmen Ostschweiz"
         breadcrumbs={[{ name: 'Leistungen', url: '/leistungen' }]}
+        faq={SERVICES_FAQ}
+        jsonLd={[
+          serviceSchema({
+            name: 'Website erstellen lassen',
+            serviceType: 'Webdesign & Webentwicklung',
+            description: 'Websites von der Landing Page bis zur Web-App mit Shop oder Buchungssystem, Lieferzeit 2–4 Wochen.',
+            url: '/leistungen',
+          }),
+        ]}
       />
       <Breadcrumbs items={[{ name: 'Leistungen', url: '/leistungen' }]} />
       <div className="relative">
@@ -135,11 +179,19 @@ export default function ServicesPage() {
             <motion.div initial={{ opacity:0, y:24 }} animate={{ opacity:1, y:0 }} transition={{ duration:0.7 }}
               className="mb-6">
               <p className="text-xs font-semibold tracking-widest uppercase mb-4" style={{ color: '#64748B' }}>Was ich anbiete</p>
-              <h1 className="text-4xl md:text-5xl font-black tracking-tight leading-tight mb-4" style={{ color: '#1E3A8A' }}>
-                Meine <span style={{ color: '#2563EB' }}>Leistungen</span>
+              <h1 className="text-4xl md:text-5xl font-black tracking-tight leading-tight mb-4 max-w-3xl" style={{ color: '#1E3A8A' }}>
+                Leistungen: Website erstellen lassen, App entwickeln, bei Google gefunden werden
               </h1>
-              <p className="text-lg max-w-xl leading-relaxed" style={{ color: '#64748B' }}>
-                Von der Website bis zur App – ich begleite dich durch den gesamten Prozess, persönlich und direkt.
+              <p className="text-lg max-w-2xl leading-relaxed mb-3" style={{ color: '#64748B' }}>
+                Von der Website bis zur App begleite ich dich durch den gesamten Prozess, persönlich und direkt.
+              </p>
+              <p className="text-base max-w-2xl leading-relaxed" style={{ color: '#64748B' }}>
+                Ich arbeite für Betriebe in der ganzen Ostschweiz, besonders in{' '}
+                <Link to="/webdesign-wil" className="underline underline-offset-4" style={{ color: '#2563EB' }}>Wil</Link>, im{' '}
+                <Link to="/webdesign-thurgau" className="underline underline-offset-4" style={{ color: '#2563EB' }}>Thurgau</Link> und im{' '}
+                <Link to="/webdesign-toggenburg" className="underline underline-offset-4" style={{ color: '#2563EB' }}>Toggenburg</Link>.
+                Beispiele findest du bei den{' '}
+                <Link to="/projekte" className="underline underline-offset-4" style={{ color: '#2563EB' }}>Projekten</Link>.
               </p>
             </motion.div>
           </div>
@@ -208,6 +260,11 @@ export default function ServicesPage() {
                       </motion.span>
                     </Link>
                   </div>
+                  {s.more && (
+                    <Link to={s.more.to} className="inline-block mt-4 text-sm font-semibold underline underline-offset-4" style={{ color:'#2563EB' }}>
+                      {s.more.label}
+                    </Link>
+                  )}
                 </motion.div>
 
                 {/* Right: Process steps */}
@@ -237,6 +294,28 @@ export default function ServicesPage() {
             </div>
           </section>
         ))}
+
+        <FAQ items={SERVICES_FAQ} title="Häufige Fragen zu Websites, Apps und SEO" />
+
+        {/* ── Regions ───────────────────────────────────────────────────── */}
+        <section className="py-16 md:py-20" style={{ background:'#FFFFFF' }}>
+          <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-[2fr_3fr] gap-10 lg:gap-16">
+            <div>
+              <h2 className="text-3xl md:text-4xl font-black mb-4" style={{ color: '#1E3A8A' }}>Wo ich arbeite</h2>
+              <p className="leading-relaxed" style={{ color: '#64748B' }}>
+                Besprechungen finden vor Ort oder per Video statt. Zu jeder Region gibt es eine Seite mit Beispielen und den häufigsten Fragen.
+              </p>
+            </div>
+            <ul className="divide-y" role="list" style={{ borderTop:'1px solid #E2E8F0', borderBottom:'1px solid #E2E8F0', borderColor:'#E2E8F0' }}>
+              {[...LOCATIONS, SEO_PAGE].map((l) => (
+                <li key={l.slug} className="py-4" style={{ borderColor:'#E2E8F0' }}>
+                  <Link to={l.slug} className="text-lg font-bold underline underline-offset-4" style={{ color:'#2563EB' }}>{l.crumb}</Link>
+                  <p className="text-sm mt-1" style={{ color:'#64748B' }}>{l.teaser}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
 
         {/* ── Pricing CTA ───────────────────────────────────────────────── */}
         <section className="py-20" style={{ background:'#F1F5F9' }}>

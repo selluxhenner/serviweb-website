@@ -11,7 +11,6 @@ import PageLayout from '../components/PageLayout'
 import SEO from '../components/SEO'
 
 import tigerImg      from '../assets/images/projects/tiger.jpg'
-import happytunesImg from '../assets/images/projects/happytunes.jpg'
 import visionWilImg  from '../assets/images/projects/vision-wil.jpg'
 import skiserviceImg from '../assets/images/projects/skiservice-joel.jpg'
 import disruptecImg  from '../assets/images/projects/disruptec.jpg'
@@ -85,19 +84,13 @@ const WEBSITES = [
     image: tigerImg,
   },
   {
-    name: 'DJ Happy Tunes', subtitle: 'DJ & Entertainment', url: 'djhappytunes.com', category: 'Entertainment',
-    desc: 'Dynamische Portfolio-Website für DJ mit Musikproben, Event-Historie und Buchungsanfrage.',
-    features: ['Portfolio', 'Musikproben', 'Event-Liste', 'Buchungsformular'],
-    image: happytunesImg,
-  },
-  {
     name: 'VISION KUNST CAFÉBAR', subtitle: 'Urban Bar & Event – Wil', url: 'vision-wil.ch', category: 'Café & Bar',
     desc: 'Premium-Cocktails, Barista-Kaffee und Industrial-Art-Atmosphäre vereint in einem modernen Webauftritt.',
     features: ['Galerie', 'Event-Kalender', 'Kontaktformular', 'Social Media Integration'],
     image: visionWilImg,
   },
   {
-    name: 'Ski Service Joel', subtitle: 'Skiservice in Wil', url: 'skiservice-joel.ch', category: 'Service',
+    name: 'Ski Service Joel', subtitle: 'Skiservice in Oberbüren', url: 'skiservice-joel.ch', category: 'Service',
     desc: 'Professionelle Skiservice-Website mit Terminplanung, Service-Übersicht und Kontaktformular.',
     features: ['Terminplanung', 'Service-Übersicht', 'Kontaktformular', 'Responsive Design'],
     image: skiserviceImg,

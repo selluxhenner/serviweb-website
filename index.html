@@ -13,9 +13,6 @@
   -->
   <!--app-head-->
 
-  <meta name="geo.position" content="47.4245;9.3767" />
-  <meta name="ICBM" content="47.4245, 9.3767" />
-
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -58,6 +55,14 @@
         "foundingLocation": { "@type": "Place", "name": "Ostschweiz, Schweiz" },
         "knowsAbout": ["Webdesign", "Webentwicklung", "React", "Next.js", "App-Entwicklung", "SEO", "Local SEO", "Fotografie"],
         "areaServed": ["St. Gallen", "Wil", "Toggenburg", "Ostschweiz", "Thurgau", "Appenzell", "Schweiz"],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+41795350603",
+          "email": "info@serviweb.ch",
+          "areaServed": "CH",
+          "availableLanguage": ["de", "en"]
+        },
         "sameAs": [
           "https://www.instagram.com/serviweb.ch",
           "https://github.com/selluxhenner"
@@ -69,15 +74,14 @@
         "name": "Serviweb",
         "alternateName": "Serviweb – Kevin Schmid",
         "parentOrganization": { "@id": "https://www.serviweb.ch/#organization" },
-        "description": "Webdesign, Webentwicklung und App-Entwicklung für Restaurants, Bars und lokale Unternehmen in St. Gallen, Wil, im Toggenburg und der ganzen Ostschweiz.",
+        "description": "Webdesign, Webentwicklung, App-Entwicklung und lokale SEO für Restaurants, Bars und lokale Unternehmen in Wil, St. Gallen, im Thurgau, im Toggenburg und der ganzen Ostschweiz.",
         "url": "https://www.serviweb.ch",
         "telephone": "+41795350603",
         "email": "info@serviweb.ch",
         "image": "https://www.serviweb.ch/og-image.jpg",
         "logo": "https://www.serviweb.ch/logo.png",
-        "priceRange": "CHF 890 – CHF 9000",
+        "priceRange": "ab CHF 890",
         "currenciesAccepted": "CHF",
-        "paymentAccepted": "Rechnung, Banküberweisung, TWINT",
         "founder": { "@id": "https://www.serviweb.ch/#kevin-schmid" },
         "knowsLanguage": ["de-CH", "de", "en"],
         "address": {
@@ -85,7 +89,6 @@
           "addressRegion": "St. Gallen",
           "addressCountry": "CH"
         },
-        "geo": { "@type": "GeoCoordinates", "latitude": 47.4245, "longitude": 9.3767 },
         "areaServed": [
           { "@type": "City", "name": "St. Gallen" },
           { "@type": "City", "name": "Wil" },
@@ -93,14 +96,11 @@
           { "@type": "AdministrativeArea", "name": "Ostschweiz" },
           { "@type": "AdministrativeArea", "name": "Thurgau" },
           { "@type": "AdministrativeArea", "name": "Appenzell" },
+          { "@type": "City", "name": "Frauenfeld" },
+          { "@type": "City", "name": "Weinfelden" },
+          { "@type": "City", "name": "Wattwil" },
           { "@type": "Country", "name": "Schweiz" }
         ],
-        "openingHoursSpecification": [{
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "08:00",
-          "closes": "18:00"
-        }],
         "makesOffer": [
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Webdesign & Website-Entwicklung", "serviceType": "Webdesign" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "App-Entwicklung (iOS & Android)", "serviceType": "App-Entwicklung" } },

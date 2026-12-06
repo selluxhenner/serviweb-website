@@ -233,7 +233,7 @@ export default function Hero() {
                     className="text-4xl sm:text-5xl md:text-6xl font-black leading-[1.05] tracking-tight"
                     style={{ display: 'block', color: '#1E3A8A' }}
                   >
-                    Ihre Online-Präsenz.
+                    Webdesigner aus der Ostschweiz
                   </motion.span>
                 </span>
                 <span style={{ display: 'block', overflow: 'hidden', marginBottom: '0.15em' }}>
@@ -242,7 +242,7 @@ export default function Hero() {
                     className="text-4xl sm:text-5xl md:text-6xl font-black leading-[1.05] tracking-tight"
                     style={{ display: 'block', color: '#1E3A8A' }}
                   >
-                    Professionell.
+                    für Websites und Apps,
                   </motion.span>
                 </span>
                 <span style={{ display: 'block', overflow: 'hidden', marginBottom: '1.5rem' }}>
@@ -251,8 +251,7 @@ export default function Hero() {
                     className="text-4xl sm:text-5xl md:text-6xl font-black leading-[1.05] tracking-tight"
                     style={{ display: 'block' }}
                   >
-                    <span style={{ color: '#1E3A8A' }}>Persönlich. </span>
-                    <span style={{ color: '#2563EB' }}>Fertig.</span>
+                    <span style={{ color: '#2563EB' }}>persönlich umgesetzt.</span>
                   </motion.span>
                 </span>
               </motion.h1>
@@ -261,7 +260,8 @@ export default function Hero() {
 
                 <motion.p variants={fadeUp}
                   className="text-lg md:text-xl leading-relaxed max-w-2xl mb-8" style={{ color: '#64748B' }}>
-                  Ich entwickle Websites und Apps für Restaurants, Bars und Dienstleister in der Schweiz –{' '}
+                  Ich entwickle Websites und Apps für Restaurants, Bars und Dienstleister in Wil, St. Gallen,
+                  im Thurgau und im Toggenburg,{' '}
                   <span className="font-medium" style={{ color: '#0F172A' }}>ohne Agentur-Overhead</span>, ohne Fachchinesisch,
                   mit direktem Draht zu mir.
                 </motion.p>
@@ -329,7 +329,7 @@ export default function Hero() {
                 <FeatureCard
                   icon={<svg className="w-6 h-6" style={{ color: '#2563EB' }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8} aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>}
                   title="Flexibel" body="Kein starres Template. Ich passe mich Ihren Bedürfnissen an – ob kleines Restaurant oder wachsender Dienstleister."
-                  tag="Massgeschneidert"
+                  tag="Ohne Template"
                 />
               </motion.div>
             </div>
